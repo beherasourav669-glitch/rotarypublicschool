@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rotary Public School - Angul</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Rotary Public School</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#history">History</a>
+        <a href="#academics">Academics</a>
+        <a href="#admission">Admissions</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#news">News</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h1>Welcome to Rotary Public School - Angul</h1>
+    <p>Shaping Future Leaders with Excellence & Integrity</p>
+    <button onclick="scrollToSection('admission')">Apply Now</button>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>Rotary Public School, Angul is committed to providing quality education with strong moral values. We focus on academic excellence, leadership skills, and overall personality development.</p>
+</section>
+
+<section id="history">
+    <h2>Our History & Achievements</h2>
+    <p>Founded with a vision to empower young minds, Rotary Public School has consistently produced outstanding students.</p>
+    <ul>
+        <li>🏆 State Level Science Olympiad Winners</li>
+        <li>🏆 District Topper in CBSE Board Exams</li>
+        <li>🏆 National Level Sports Achievements</li>
+    </ul>
+</section>
+
+<section id="academics">
+    <h2>Academics</h2>
+    <p>We offer education from Primary to Senior Secondary levels.</p>
+    <ul>
+        <li>Science Stream</li>
+        <li>Commerce Stream</li>
+        <li>Modern Smart Classrooms</li>
+        <li>Experienced Faculty</li>
+    </ul>
+</section>
+
+<section id="admission">
+    <h2>Admission Details</h2>
+    <p>Admissions are open for the academic session 2026-27.</p>
+    <p>Required Documents:</p>
+    <ul>
+        <li>Birth Certificate</li>
+        <li>Previous School Report Card</li>
+        <li>Passport Size Photographs</li>
+    </ul>
+    <a href="#" class="download-btn">Download Admission Form</a>
+</section>
+
+<section id="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid">
+        <div class="gallery-item">School Event</div>
+        <div class="gallery-item">Annual Function</div>
+        <div class="gallery-item">Sports Day</div>
+        <div class="gallery-item">Science Exhibition</div>
+    </div>
+</section>
+
+<section id="news">
+    <h2>Latest News & Events</h2>
+    <div class="news-box">
+        <h3>Annual Day Celebration</h3>
+        <p>Join us for the grand annual celebration on 25th March.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Angul, Odisha</p>
+    <p>Email: info@rotarypublicschoolangul.in</p>
+    <p>Phone: +91 9876543210</p>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Rotary Public School - Angul | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
